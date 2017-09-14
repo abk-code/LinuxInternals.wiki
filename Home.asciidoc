@@ -1060,4 +1060,3 @@ NUMA/Enterprise architectures.
 	equivalents and configure the device controller with physical address.  In
 	few cases there could be probable side effects when DMA memory is cached in
 	CPU caches.
-
